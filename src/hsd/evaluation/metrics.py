@@ -3,10 +3,10 @@ from __future__ import annotations
 import numpy as np
 from sklearn.metrics import (
     accuracy_score,
+    cohen_kappa_score,
     confusion_matrix,
     f1_score,
     precision_recall_fscore_support,
-    cohen_kappa_score,
 )
 
 from hsd.common.labels import CLASS_NAMES, SEVERITY_NAMES, TARGET_NAMES
@@ -16,6 +16,12 @@ BOOTSTRAP_SEED: int = 42
 CONFIDENCE_LEVEL: float = 0.95
 
 
+def macro_f1(y_true: np.ndarray, y_pred: np.ndarray, labels: list[int]) -> float:
+    return float(
+        f1_score(y_true, y_pred, labels=labels, average="macro", zero_division=0)
+    )
+
+
 def class_metrics(y_true: np.ndarray, y_pred: np.ndarray) -> dict[str, object]:
     labels = list(range(len(CLASS_NAMES)))
     precision, recall, f1, support = precision_recall_fscore_support(
@@ -23,13 +29,19 @@ def class_metrics(y_true: np.ndarray, y_pred: np.ndarray) -> dict[str, object]:
     )
     raw = confusion_matrix(y_true, y_pred, labels=labels)
     row_sums = raw.sum(axis=1, keepdims=True)
-    normalized = np.divide(raw, row_sums, out=np.zeros_like(raw, dtype=np.float64), where=row_sums > 0)
+    normalized = np.divide(
+        raw,
+        row_sums,
+        out=np.zeros_like(raw, dtype=np.float64),
+        where=row_sums > 0,
+    )
+    weighted = f1_score(
+        y_true, y_pred, labels=labels, average="weighted", zero_division=0
+    )
     return {
         "accuracy": float(accuracy_score(y_true, y_pred)),
-        "macro_f1": float(f1_score(y_true, y_pred, labels=labels, average="macro", zero_division=0)),
-        "weighted_f1": float(
-            f1_score(y_true, y_pred, labels=labels, average="weighted", zero_division=0)
-        ),
+        "macro_f1": macro_f1(y_true, y_pred, labels),
+        "weighted_f1": float(weighted),
         "per_class": {
             name: {
                 "precision": float(precision[index]),
@@ -53,7 +65,7 @@ def severity_metrics(y_true: np.ndarray, y_pred: np.ndarray) -> dict[str, object
     return {
         "rows": int(len(y_true)),
         "accuracy": float(accuracy_score(y_true, y_pred)),
-        "macro_f1": float(f1_score(y_true, y_pred, labels=labels, average="macro", zero_division=0)),
+        "macro_f1": macro_f1(y_true, y_pred, labels),
         "per_level": {
             name: {
                 "precision": float(precision[index]),
@@ -101,21 +113,14 @@ def target_metrics(y_true: np.ndarray, y_pred: np.ndarray) -> dict[str, object]:
 def per_source_metrics(
     sources: np.ndarray, y_true: np.ndarray, y_pred: np.ndarray
 ) -> dict[str, dict[str, float]]:
+    labels = list(range(len(CLASS_NAMES)))
     result: dict[str, dict[str, float]] = {}
     for source in sorted(set(sources.tolist())):
         mask = sources == source
         result[source] = {
             "rows": float(mask.sum()),
             "accuracy": float(accuracy_score(y_true[mask], y_pred[mask])),
-            "macro_f1": float(
-                f1_score(
-                    y_true[mask],
-                    y_pred[mask],
-                    labels=list(range(len(CLASS_NAMES))),
-                    average="macro",
-                    zero_division=0,
-                )
-            ),
+            "macro_f1": macro_f1(y_true[mask], y_pred[mask], labels),
         }
     return result
 
@@ -131,12 +136,14 @@ def bootstrap_interval(
         if metric == "accuracy":
             values[index] = accuracy_score(y_true[sample], y_pred[sample])
         else:
-            values[index] = f1_score(
-                y_true[sample], y_pred[sample], labels=labels, average="macro", zero_division=0
-            )
+            values[index] = macro_f1(y_true[sample], y_pred[sample], labels)
     tail = (1.0 - CONFIDENCE_LEVEL) / 2.0
     lower, upper = np.quantile(values, [tail, 1.0 - tail])
-    return {"estimate": float(np.mean(values)), "lower": float(lower), "upper": float(upper)}
+    return {
+        "estimate": float(np.mean(values)),
+        "lower": float(lower),
+        "upper": float(upper),
+    }
 
 
 def bootstrap_section(
@@ -148,8 +155,12 @@ def bootstrap_section(
     class_labels = list(range(len(CLASS_NAMES)))
     severity_labels = list(range(len(SEVERITY_NAMES)))
     return {
-        "class_accuracy": bootstrap_interval(class_true, class_pred, "accuracy", class_labels),
-        "class_macro_f1": bootstrap_interval(class_true, class_pred, "macro_f1", class_labels),
+        "class_accuracy": bootstrap_interval(
+            class_true, class_pred, "accuracy", class_labels
+        ),
+        "class_macro_f1": bootstrap_interval(
+            class_true, class_pred, "macro_f1", class_labels
+        ),
         "severity_accuracy": bootstrap_interval(
             severity_true, severity_pred, "accuracy", severity_labels
         ),
