@@ -1,0 +1,1694 @@
+[
+  {
+    "index": 0,
+    "predicted_class": "neither",
+    "probability": 0.9203826785087585,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "rights",
+        "weight": 0.16885475141106698
+      },
+      {
+        "word": "equal",
+        "weight": 0.12607659749799358
+      },
+      {
+        "word": "muslims",
+        "weight": -0.041531624200513054
+      },
+      {
+        "word": "user",
+        "weight": -0.0391282781657901
+      },
+      {
+        "word": "We",
+        "weight": 0.02917387688835416
+      },
+      {
+        "word": "s",
+        "weight": -0.025836231877866798
+      },
+      {
+        "word": "less",
+        "weight": 0.0233681773485797
+      },
+      {
+        "word": "of",
+        "weight": 0.021603351936084307
+      },
+      {
+        "word": "anybody",
+        "weight": 0.02116958896576269
+      },
+      {
+        "word": "not",
+        "weight": 0.020088660592387873
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "@",
+        "weight": -0.05945710465312004
+      },
+      {
+        "word": "muslims",
+        "weight": -0.0480885966680944
+      },
+      {
+        "word": "rights",
+        "weight": 0.04734484991058707
+      },
+      {
+        "word": "user @",
+        "weight": -0.04613466188311577
+      },
+      {
+        "word": "rights...",
+        "weight": 0.038184426724910736
+      },
+      {
+        "word": "more. #",
+        "weight": -0.03073052130639553
+      },
+      {
+        "word": "equal",
+        "weight": 0.028988664504140615
+      },
+      {
+        "word": "Article370Scrapped",
+        "weight": 0.026626255363225937
+      },
+      {
+        "word": "with",
+        "weight": 0.02332207653671503
+      },
+      {
+        "word": "are",
+        "weight": 0.020453897304832935
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "predicted_class": "neither",
+    "probability": 0.8890808820724487,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "fuck",
+        "weight": -0.29020989681889964
+      },
+      {
+        "word": "stupid",
+        "weight": -0.13761436491534057
+      },
+      {
+        "word": "articles",
+        "weight": 0.1280053330843992
+      },
+      {
+        "word": "It",
+        "weight": 0.1243690540001981
+      },
+      {
+        "word": "in",
+        "weight": 0.11756845296816247
+      },
+      {
+        "word": "is",
+        "weight": 0.11310040953484904
+      },
+      {
+        "word": "for",
+        "weight": 0.11006645114870686
+      },
+      {
+        "word": "trying",
+        "weight": 0.10153415292622676
+      },
+      {
+        "word": "one",
+        "weight": 0.03753901706967739
+      },
+      {
+        "word": "good",
+        "weight": -0.01981434900398631
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "fuck",
+        "weight": -0.19367433234491638
+      },
+      {
+        "word": "stupid",
+        "weight": -0.18801435742260675
+      },
+      {
+        "word": "It'",
+        "weight": 0.0331987687968649
+      },
+      {
+        "word": "horrible",
+        "weight": -0.031938890303526035
+      },
+      {
+        "word": "simple.",
+        "weight": 0.02587571833282709
+      },
+      {
+        "word": "a",
+        "weight": -0.02462889517754685
+      },
+      {
+        "word": ":::",
+        "weight": 0.023847982345614582
+      },
+      {
+        "word": "swept",
+        "weight": -0.019854719607993426
+      },
+      {
+        "word": "nobody",
+        "weight": 0.019372724287677556
+      },
+      {
+        "word": "by",
+        "weight": -0.018444326548878065
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "predicted_class": "neither",
+    "probability": 0.8956392407417297,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "forked",
+        "weight": -0.003379733258954341
+      },
+      {
+        "word": "was",
+        "weight": -0.0019422218353027784
+      },
+      {
+        "word": "Speak",
+        "weight": -0.0019412610736465714
+      },
+      {
+        "word": "How",
+        "weight": 0.0015635355428404482
+      },
+      {
+        "word": "this",
+        "weight": -0.0014866180789451925
+      },
+      {
+        "word": "criticism",
+        "weight": -0.0014329567504197788
+      },
+      {
+        "word": "religions",
+        "weight": 0.00139600929817362
+      },
+      {
+        "word": "neutral",
+        "weight": -0.0013933383213403012
+      },
+      {
+        "word": "something",
+        "weight": -0.0013174418254809014
+      },
+      {
+        "word": "talk",
+        "weight": 0.0012442028023213363
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "was",
+        "weight": 0.008109370712190866
+      },
+      {
+        "word": "forked",
+        "weight": -0.007697064895182848
+      },
+      {
+        "word": "references,",
+        "weight": 0.006645208317786455
+      },
+      {
+        "word": "here. (",
+        "weight": 0.00569169867473344
+      },
+      {
+        "word": "Keating",
+        "weight": -0.004880388174206019
+      },
+      {
+        "word": "religions",
+        "weight": -0.003927033301442862
+      },
+      {
+        "word": "by (",
+        "weight": 0.003905688102046649
+      },
+      {
+        "word": "forked",
+        "weight": -0.0036136494794239598
+      },
+      {
+        "word": "page'",
+        "weight": 0.003510862526794275
+      },
+      {
+        "word": "similar,",
+        "weight": 0.003030886873602867
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "predicted_class": "neither",
+    "probability": 0.8930292725563049,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "churlish",
+        "weight": -0.002758968643588479
+      },
+      {
+        "word": "me",
+        "weight": -0.002156530446390417
+      },
+      {
+        "word": "Wikipedia",
+        "weight": -0.0020739181237513942
+      },
+      {
+        "word": "Considering",
+        "weight": 0.001996397184695743
+      },
+      {
+        "word": "30kB",
+        "weight": -0.001841283383055239
+      },
+      {
+        "word": "editors",
+        "weight": 0.001819944031366557
+      },
+      {
+        "word": "or",
+        "weight": -0.0016967648796984928
+      },
+      {
+        "word": "Not",
+        "weight": 0.0016128523997169652
+      },
+      {
+        "word": "call",
+        "weight": 0.0008364843645844768
+      },
+      {
+        "word": "the",
+        "weight": 0.00020275979530665956
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "churlish",
+        "weight": -0.043894429225474596
+      },
+      {
+        "word": "seems",
+        "weight": 0.03698017681017518
+      },
+      {
+        "word": "suppose",
+        "weight": 0.007116053253412247
+      },
+      {
+        "word": "me",
+        "weight": 0.005354053340852261
+      },
+      {
+        "word": "editors,",
+        "weight": 0.004458720795810223
+      },
+      {
+        "word": "it",
+        "weight": 0.004290774464607239
+      },
+      {
+        "word": "or",
+        "weight": 0.0031108349561691285
+      },
+      {
+        "word": "recommendations",
+        "weight": 0.00212342981249094
+      },
+      {
+        "word": "invested",
+        "weight": -0.001708722673356533
+      },
+      {
+        "word": "prose,",
+        "weight": 0.001658955216407776
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "predicted_class": "neither",
+    "probability": 0.8814727663993835,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "section",
+        "weight": 0.0025847318995480886
+      },
+      {
+        "word": "unconvincing",
+        "weight": -0.0025389671035362144
+      },
+      {
+        "word": "gestalt",
+        "weight": -0.002062028901715617
+      },
+      {
+        "word": "lacks",
+        "weight": -0.001857766976648282
+      },
+      {
+        "word": "I",
+        "weight": -0.001785396693378679
+      },
+      {
+        "word": "our",
+        "weight": -0.0017430953749111768
+      },
+      {
+        "word": "shouldn",
+        "weight": 0.0013761315447235458
+      },
+      {
+        "word": "also",
+        "weight": 0.0009009698975767496
+      },
+      {
+        "word": "it",
+        "weight": 0.0007236723604181213
+      },
+      {
+        "word": "theory",
+        "weight": 0.0004358521554678437
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "woollier",
+        "weight": -0.016803098661075166
+      },
+      {
+        "word": "at",
+        "weight": 0.007458109323951331
+      },
+      {
+        "word": "of",
+        "weight": 0.005913867563759158
+      },
+      {
+        "word": "elements",
+        "weight": 0.00528109200435864
+      },
+      {
+        "word": "but",
+        "weight": 0.0039318603104649685
+      },
+      {
+        "word": "the \"\"",
+        "weight": 0.003671300072561611
+      },
+      {
+        "word": "\" ==",
+        "weight": -0.0032985173165798187
+      },
+      {
+        "word": "brushing",
+        "weight": -0.0032838928428563204
+      },
+      {
+        "word": "or",
+        "weight": 0.002794172127659504
+      },
+      {
+        "word": "or",
+        "weight": 0.002468110196344502
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "predicted_class": "offensive",
+    "probability": 0.8208356499671936,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "bugger",
+        "weight": 0.7524117674286883
+      },
+      {
+        "word": "wish",
+        "weight": -0.03617085970313875
+      },
+      {
+        "word": "I",
+        "weight": 0.030183635459115826
+      },
+      {
+        "word": "Oh",
+        "weight": -0.028065650837434345
+      },
+      {
+        "word": "16",
+        "weight": 0.022665451834039053
+      },
+      {
+        "word": "sockies",
+        "weight": 0.01994898106751324
+      },
+      {
+        "word": "25",
+        "weight": 0.013849209743778443
+      },
+      {
+        "word": "loved",
+        "weight": -0.010685990174160243
+      },
+      {
+        "word": "my",
+        "weight": -0.007873244614059478
+      },
+      {
+        "word": "had",
+        "weight": -0.007543193956460452
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "bugger!",
+        "weight": 0.6683067178819329
+      },
+      {
+        "word": "sockies!",
+        "weight": 0.0895450433017686
+      },
+      {
+        "word": "16+",
+        "weight": -0.08853582106530666
+      },
+      {
+        "word": "Oh,",
+        "weight": 0.08536434010602534
+      },
+      {
+        "word": "wish",
+        "weight": -0.035009031067602336
+      },
+      {
+        "word": "I",
+        "weight": 0.02810089848935604
+      },
+      {
+        "word": "I",
+        "weight": 0.01351994217839092
+      },
+      {
+        "word": "I",
+        "weight": 0.012287913239561021
+      },
+      {
+        "word": "loved",
+        "weight": -0.009599213022738695
+      },
+      {
+        "word": "had",
+        "weight": 0.005707750329747796
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "predicted_class": "offensive",
+    "probability": 0.35759106278419495,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "homosexuals",
+        "weight": 0.23295890489423604
+      },
+      {
+        "word": "Muslims",
+        "weight": 0.059864921233560804
+      },
+      {
+        "word": "Hate",
+        "weight": 0.05873091704786482
+      },
+      {
+        "word": "views",
+        "weight": -0.051788320543557996
+      },
+      {
+        "word": "them",
+        "weight": 0.04286760374174178
+      },
+      {
+        "word": "etc",
+        "weight": -0.036528991580578145
+      },
+      {
+        "word": "reverted",
+        "weight": -0.02866306439752964
+      },
+      {
+        "word": "qualifies",
+        "weight": -0.027453431626600657
+      },
+      {
+        "word": "on",
+        "weight": -0.027174052650632722
+      },
+      {
+        "word": "been",
+        "weight": -0.024699526503391037
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "homosexuals,",
+        "weight": 0.23227815609425306
+      },
+      {
+        "word": "Hate",
+        "weight": 0.0927177396370098
+      },
+      {
+        "word": "Muslims,",
+        "weight": 0.08648263840586878
+      },
+      {
+        "word": "them",
+        "weight": 0.05740821489598602
+      },
+      {
+        "word": "Conservapedia",
+        "weight": -0.05607260437682271
+      },
+      {
+        "word": "hate",
+        "weight": 0.04003758716862649
+      },
+      {
+        "word": "tag",
+        "weight": -0.02520934969652444
+      },
+      {
+        "word": "addition",
+        "weight": -0.024737401166930795
+      },
+      {
+        "word": "been",
+        "weight": -0.020496377255767584
+      },
+      {
+        "word": "views",
+        "weight": -0.019884463225025684
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "predicted_class": "offensive",
+    "probability": 0.6680477857589722,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "TRUMP",
+        "weight": 0.22260811199628155
+      },
+      {
+        "word": "CLOSE",
+        "weight": 0.16122631776961305
+      },
+      {
+        "word": "DOWN",
+        "weight": 0.08333825934187354
+      },
+      {
+        "word": "NOW",
+        "weight": -0.04370261103534726
+      },
+      {
+        "word": "THE",
+        "weight": 0.040625039907628724
+      },
+      {
+        "word": "BORDER",
+        "weight": -0.009298737345553684
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "TRUMP",
+        "weight": 0.4116773954592645
+      },
+      {
+        "word": "BORDER",
+        "weight": 0.09663921291939914
+      },
+      {
+        "word": "DOWN!",
+        "weight": 0.05811903811991215
+      },
+      {
+        "word": "CLOSE",
+        "weight": 0.043044928926974535
+      },
+      {
+        "word": "NOW",
+        "weight": -0.014160772785544395
+      },
+      {
+        "word": "THE",
+        "weight": 0.0057388965506106615
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "predicted_class": "offensive",
+    "probability": 0.7782571315765381,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "stupid",
+        "weight": 0.4584930185152419
+      },
+      {
+        "word": "bathroom",
+        "weight": 0.08655430152389842
+      },
+      {
+        "word": "lollollollollollollollollol",
+        "weight": -0.05129090949965965
+      },
+      {
+        "word": "a",
+        "weight": 0.0487449637688001
+      },
+      {
+        "word": "lolcat",
+        "weight": 0.0477542189766737
+      },
+      {
+        "word": "to",
+        "weight": 0.024851336038841574
+      },
+      {
+        "word": "back",
+        "weight": -0.024531508432586915
+      },
+      {
+        "word": "rofl",
+        "weight": -0.023445846860737
+      },
+      {
+        "word": "dont",
+        "weight": -0.02209560150295866
+      },
+      {
+        "word": "iz",
+        "weight": -0.02182570491927156
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "stupid",
+        "weight": 0.3935292231035419
+      },
+      {
+        "word": "lolcat.",
+        "weight": 0.1221917571965605
+      },
+      {
+        "word": "==",
+        "weight": -0.10509447351796553
+      },
+      {
+        "word": "a",
+        "weight": 0.09123703488148749
+      },
+      {
+        "word": "of",
+        "weight": 0.0826881438260898
+      },
+      {
+        "word": "face",
+        "weight": 0.08258319064043462
+      },
+      {
+        "word": "bathroom",
+        "weight": 0.07418870960827917
+      },
+      {
+        "word": "postsss ==",
+        "weight": -0.04912575683556497
+      },
+      {
+        "word": "to",
+        "weight": 0.033511256566271186
+      },
+      {
+        "word": "go",
+        "weight": 0.0334709485177882
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "predicted_class": "offensive",
+    "probability": 0.6574973464012146,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "YOU",
+        "weight": 0.5016022486622371
+      },
+      {
+        "word": "RACIST",
+        "weight": -0.19012617296538425
+      },
+      {
+        "word": "ASSHOLE",
+        "weight": -0.11865264786550109
+      },
+      {
+        "word": "FUCK",
+        "weight": -0.09554170290668976
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "FUCK",
+        "weight": 0.23592577129602432
+      },
+      {
+        "word": "YOU",
+        "weight": 0.2022567349486053
+      },
+      {
+        "word": "YOU,",
+        "weight": 0.18805057927966118
+      },
+      {
+        "word": "RACIST",
+        "weight": -0.10003526648506522
+      },
+      {
+        "word": "ASSHOLE",
+        "weight": 0.09948564507067204
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "predicted_class": "hate",
+    "probability": 0.6016942262649536,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "Deport",
+        "weight": 0.4953213934672147
+      },
+      {
+        "word": "them",
+        "weight": 0.10532450143235139
+      },
+      {
+        "word": "all",
+        "weight": 0.0656976881098792
+      },
+      {
+        "word": "URL",
+        "weight": -0.06302927941399264
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "Deport",
+        "weight": 0.4052984993904829
+      },
+      {
+        "word": "them",
+        "weight": 0.17215201817452908
+      },
+      {
+        "word": "URL",
+        "weight": -0.04698037542402744
+      },
+      {
+        "word": "all",
+        "weight": 0.0160409826785326
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "predicted_class": "hate",
+    "probability": 0.6318464875221252,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "Chimpanzees",
+        "weight": 0.1277889300793095
+      },
+      {
+        "word": "Upside",
+        "weight": 0.1167141915624991
+      },
+      {
+        "word": "Community",
+        "weight": 0.10875415948517342
+      },
+      {
+        "word": "Arizona",
+        "weight": 0.09847038911249172
+      },
+      {
+        "word": "supplying",
+        "weight": 0.07742213867712311
+      },
+      {
+        "word": "Females",
+        "weight": 0.07526540309299494
+      },
+      {
+        "word": "at",
+        "weight": -0.04343698047884712
+      },
+      {
+        "word": "GRAINS",
+        "weight": -0.03991002881056918
+      },
+      {
+        "word": "Babies",
+        "weight": -0.037936459102369195
+      },
+      {
+        "word": "In",
+        "weight": -0.020320457052643483
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "Diapers +",
+        "weight": 0.07737723510945216
+      },
+      {
+        "word": "Abusing",
+        "weight": 0.06515038249199279
+      },
+      {
+        "word": "their",
+        "weight": 0.05733038691271629
+      },
+      {
+        "word": "Top ,",
+        "weight": 0.048518591618631035
+      },
+      {
+        "word": "HA!",
+        "weight": -0.04589456267422065
+      },
+      {
+        "word": "Arizona",
+        "weight": 0.042671888950280845
+      },
+      {
+        "word": "drugs",
+        "weight": 0.04239301042451354
+      },
+      {
+        "word": "They",
+        "weight": 0.040974767704028636
+      },
+      {
+        "word": "Community!",
+        "weight": 0.03630079870345071
+      },
+      {
+        "word": "THE",
+        "weight": -0.036293176061008126
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "predicted_class": "offensive",
+    "probability": 0.8004827499389648,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "batshit",
+        "weight": 0.21917493241466365
+      },
+      {
+        "word": "crazy",
+        "weight": 0.06652949992664052
+      },
+      {
+        "word": "strippers",
+        "weight": 0.050606305432023116
+      },
+      {
+        "word": "her",
+        "weight": -0.04195478197701952
+      },
+      {
+        "word": "well",
+        "weight": -0.040694912349203
+      },
+      {
+        "word": "only",
+        "weight": -0.03866297612680614
+      },
+      {
+        "word": "who",
+        "weight": 0.037468882411974956
+      },
+      {
+        "word": "polls",
+        "weight": 0.023733701935896506
+      },
+      {
+        "word": "no",
+        "weight": 0.018565294912796255
+      },
+      {
+        "word": "Do",
+        "weight": 0.018512576908012925
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "batshit",
+        "weight": 0.27048284793272614
+      },
+      {
+        "word": "strippers.",
+        "weight": 0.11256931652314961
+      },
+      {
+        "word": "admires",
+        "weight": -0.05555742874275893
+      },
+      {
+        "word": "loud",
+        "weight": 0.04658898012712598
+      },
+      {
+        "word": "are",
+        "weight": 0.04366679210215807
+      },
+      {
+        "word": "these",
+        "weight": 0.04064772021956742
+      },
+      {
+        "word": "only",
+        "weight": 0.03770388651173562
+      },
+      {
+        "word": "one",
+        "weight": -0.031784528749994934
+      },
+      {
+        "word": "care",
+        "weight": 0.03130527673056349
+      },
+      {
+        "word": "ones",
+        "weight": 0.026082882308401167
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "predicted_class": "hate",
+    "probability": 0.46767380833625793,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "gay",
+        "weight": 0.43246473274046543
+      },
+      {
+        "word": "I",
+        "weight": -0.12325162640596073
+      },
+      {
+        "word": "hater",
+        "weight": 0.11388171187086985
+      },
+      {
+        "word": "going",
+        "weight": -0.062182707924588736
+      },
+      {
+        "word": "to",
+        "weight": -0.041072913820382174
+      },
+      {
+        "word": "evil",
+        "weight": 0.040608193924425814
+      },
+      {
+        "word": "m",
+        "weight": -0.016975629575018143
+      },
+      {
+        "word": "so",
+        "weight": 0.011657347843491215
+      },
+      {
+        "word": "hell",
+        "weight": 0.01069507488052145
+      },
+      {
+        "word": "an",
+        "weight": 0.010639492897674449
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "gay",
+        "weight": 0.33272541174665093
+      },
+      {
+        "word": "hater",
+        "weight": 0.10578399884980172
+      },
+      {
+        "word": "going",
+        "weight": -0.04385092086158693
+      },
+      {
+        "word": "evil",
+        "weight": 0.04321874771267176
+      },
+      {
+        "word": "so",
+        "weight": -0.033455419761594385
+      },
+      {
+        "word": "I'",
+        "weight": -0.02899382304167375
+      },
+      {
+        "word": "I'",
+        "weight": -0.021621430350933224
+      },
+      {
+        "word": "an",
+        "weight": 0.017293300945311785
+      },
+      {
+        "word": "m",
+        "weight": -0.017039641679730266
+      },
+      {
+        "word": "m",
+        "weight": -0.003519819350913167
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "predicted_class": "offensive",
+    "probability": 0.48270556330680847,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "against",
+        "weight": 0.0779472508366929
+      },
+      {
+        "word": "believes",
+        "weight": 0.06494369432074269
+      },
+      {
+        "word": "white",
+        "weight": 0.06243962408157767
+      },
+      {
+        "word": "ANTIFA",
+        "weight": 0.06073549694246547
+      },
+      {
+        "word": "assault",
+        "weight": -0.055614498489498856
+      },
+      {
+        "word": "Holocaust",
+        "weight": -0.04737470695091056
+      },
+      {
+        "word": "Spic",
+        "weight": -0.04236241632163695
+      },
+      {
+        "word": "They",
+        "weight": 0.03803170079236719
+      },
+      {
+        "word": "them",
+        "weight": -0.036545848310242234
+      },
+      {
+        "word": "Stop",
+        "weight": -0.020503192181524847
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "fuckinmg",
+        "weight": 0.07229267957154661
+      },
+      {
+        "word": "Holocaust",
+        "weight": -0.06319706735666841
+      },
+      {
+        "word": "socialism",
+        "weight": 0.05392639432102442
+      },
+      {
+        "word": "white",
+        "weight": 0.05287623219192028
+      },
+      {
+        "word": "racial",
+        "weight": 0.04871112352702767
+      },
+      {
+        "word": "race",
+        "weight": 0.034889931324869394
+      },
+      {
+        "word": "trial",
+        "weight": -0.031126734509598464
+      },
+      {
+        "word": "committed",
+        "weight": -0.03105970547767356
+      },
+      {
+        "word": "Spic\"",
+        "weight": 0.029164383304305375
+      },
+      {
+        "word": "that",
+        "weight": 0.027898482629097998
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "predicted_class": "threat",
+    "probability": 0.9876992702484131,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "kill",
+        "weight": 0.7248328243632768
+      },
+      {
+        "word": "Israel",
+        "weight": 0.04788287440080777
+      },
+      {
+        "word": "trump",
+        "weight": 0.04228883884908229
+      },
+      {
+        "word": "muslim",
+        "weight": -0.04190088722039348
+      },
+      {
+        "word": "to",
+        "weight": 0.03456149007350327
+      },
+      {
+        "word": "friend",
+        "weight": -0.02966154949638879
+      },
+      {
+        "word": "I",
+        "weight": 0.027399476279689767
+      },
+      {
+        "word": "fucking",
+        "weight": 0.027365860897773677
+      },
+      {
+        "word": "is",
+        "weight": -0.021195259120457888
+      },
+      {
+        "word": "we",
+        "weight": 0.020619144965855773
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "kill",
+        "weight": 0.41232621582457796
+      },
+      {
+        "word": "kill",
+        "weight": 0.40246177336666733
+      },
+      {
+        "word": "trump",
+        "weight": 0.04296838864684105
+      },
+      {
+        "word": "will",
+        "weight": 0.04142474406398833
+      },
+      {
+        "word": "Israel",
+        "weight": 0.025631097552832216
+      },
+      {
+        "word": "hope",
+        "weight": 0.023445474915206432
+      },
+      {
+        "word": "jews",
+        "weight": -0.022062731557525694
+      },
+      {
+        "word": "and",
+        "weight": -0.01782819894142449
+      },
+      {
+        "word": "muslim",
+        "weight": 0.017547865048982203
+      },
+      {
+        "word": "US",
+        "weight": -0.014343060529790818
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "predicted_class": "threat",
+    "probability": 0.9814855456352234,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "slut",
+        "weight": 0.5151915532241779
+      },
+      {
+        "word": "throw",
+        "weight": 0.40964676713855863
+      },
+      {
+        "word": "story",
+        "weight": -0.15439744570437672
+      },
+      {
+        "word": "off",
+        "weight": 0.13938534074076198
+      },
+      {
+        "word": "building",
+        "weight": 0.10987991074392607
+      },
+      {
+        "word": "would",
+        "weight": 0.10782037641325212
+      },
+      {
+        "word": "20",
+        "weight": 0.04462731484642485
+      },
+      {
+        "word": "a",
+        "weight": 0.031120894181980302
+      },
+      {
+        "word": "gladly",
+        "weight": 0.025488850059091888
+      },
+      {
+        "word": "this",
+        "weight": 0.015433155716138897
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "throw",
+        "weight": 0.4024320028256625
+      },
+      {
+        "word": "slut",
+        "weight": 0.27035085391253233
+      },
+      {
+        "word": "this",
+        "weight": 0.1018812982365489
+      },
+      {
+        "word": "would",
+        "weight": 0.07112057600170374
+      },
+      {
+        "word": "off",
+        "weight": 0.05338511988520622
+      },
+      {
+        "word": "building",
+        "weight": 0.042564681731164455
+      },
+      {
+        "word": "story",
+        "weight": -0.030369865708053112
+      },
+      {
+        "word": "gladly",
+        "weight": 0.01645868574269116
+      },
+      {
+        "word": "20",
+        "weight": -0.006076903082430363
+      },
+      {
+        "word": "of",
+        "weight": -0.0035487115383148193
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "predicted_class": "threat",
+    "probability": 0.6959407925605774,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "camps",
+        "weight": 0.273980061388707
+      },
+      {
+        "word": "Put",
+        "weight": 0.27274521530126195
+      },
+      {
+        "word": "leave",
+        "weight": -0.228647785497781
+      },
+      {
+        "word": "Jews",
+        "weight": 0.20386528311894667
+      },
+      {
+        "word": "again",
+        "weight": -0.09292238730324819
+      },
+      {
+        "word": "they",
+        "weight": -0.08694013306153921
+      },
+      {
+        "word": "will",
+        "weight": 0.07296977985090858
+      },
+      {
+        "word": "never",
+        "weight": 0.07184156894133804
+      },
+      {
+        "word": "time",
+        "weight": 0.07166050860613944
+      },
+      {
+        "word": "all",
+        "weight": 0.054992313896775155
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "Put",
+        "weight": 0.28387604048475623
+      },
+      {
+        "word": "Jews",
+        "weight": 0.16133615327998996
+      },
+      {
+        "word": "in",
+        "weight": 0.15664166072383523
+      },
+      {
+        "word": "camps",
+        "weight": 0.0988354911096394
+      },
+      {
+        "word": "the",
+        "weight": 0.09356433851644397
+      },
+      {
+        "word": "they",
+        "weight": -0.05643277685157955
+      },
+      {
+        "word": "again.",
+        "weight": -0.05382216884754598
+      },
+      {
+        "word": "never",
+        "weight": -0.030441767303273082
+      },
+      {
+        "word": "this",
+        "weight": 0.028872026363387704
+      },
+      {
+        "word": "time",
+        "weight": 0.026561442064121366
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "predicted_class": "threat",
+    "probability": 0.9806084632873535,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "Genocide",
+        "weight": 0.26573164936230625
+      },
+      {
+        "word": "wipe",
+        "weight": 0.2331429278194418
+      },
+      {
+        "word": "planning",
+        "weight": 0.07744194937153817
+      },
+      {
+        "word": "we",
+        "weight": 0.06598010934056243
+      },
+      {
+        "word": "to",
+        "weight": 0.05535239010813853
+      },
+      {
+        "word": "Pls",
+        "weight": 0.048581589145108295
+      },
+      {
+        "word": "is",
+        "weight": -0.04493121983321277
+      },
+      {
+        "word": "of",
+        "weight": 0.04486702429532174
+      },
+      {
+        "word": "the",
+        "weight": 0.04467372010619781
+      },
+      {
+        "word": "tell",
+        "weight": -0.038387492528151455
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "Genocide",
+        "weight": 0.16232372605009004
+      },
+      {
+        "word": "wipe",
+        "weight": 0.14585181884467602
+      },
+      {
+        "word": "planning",
+        "weight": 0.13885205617407337
+      },
+      {
+        "word": "will",
+        "weight": 0.12831195048056543
+      },
+      {
+        "word": "Kashmiri",
+        "weight": 0.0589573496254161
+      },
+      {
+        "word": "we",
+        "weight": 0.048780075390823185
+      },
+      {
+        "word": "Dear @",
+        "weight": 0.046209135092794895
+      },
+      {
+        "word": "biggest",
+        "weight": 0.04043581458972767
+      },
+      {
+        "word": "u #",
+        "weight": 0.04008335491839366
+      },
+      {
+        "word": "Kashmir",
+        "weight": 0.032928734338687114
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "predicted_class": "threat",
+    "probability": 0.9373686909675598,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "kill",
+        "weight": 0.6963750306687969
+      },
+      {
+        "word": "Americans",
+        "weight": 0.1651414202625637
+      },
+      {
+        "word": "URL",
+        "weight": 0.11148322684142735
+      },
+      {
+        "word": "shit",
+        "weight": 0.07623822124327956
+      },
+      {
+        "word": "that",
+        "weight": -0.06934039204136154
+      },
+      {
+        "word": "Arabs",
+        "weight": 0.06516314244208728
+      },
+      {
+        "word": "to",
+        "weight": 0.06399343562684237
+      },
+      {
+        "word": "Use",
+        "weight": 0.056142569518750525
+      },
+      {
+        "word": "Not",
+        "weight": -0.032580090857264515
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "kill",
+        "weight": 0.7815410052426159
+      },
+      {
+        "word": "Arabs.",
+        "weight": 0.04749934526626021
+      },
+      {
+        "word": "to",
+        "weight": 0.038370126858353615
+      },
+      {
+        "word": "Not",
+        "weight": -0.037493116804398596
+      },
+      {
+        "word": "Americans\"",
+        "weight": 0.028864118037745357
+      },
+      {
+        "word": "Use",
+        "weight": 0.02004606230184436
+      },
+      {
+        "word": "URL",
+        "weight": 0.012322934111580253
+      },
+      {
+        "word": "\"",
+        "weight": -0.010847990401089191
+      },
+      {
+        "word": "shit",
+        "weight": -0.008105181390419602
+      },
+      {
+        "word": "that",
+        "weight": -0.00045724515803158283
+      }
+    ]
+  }
+]

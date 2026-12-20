@@ -1,0 +1,1802 @@
+[
+  {
+    "index": 0,
+    "predicted_class": "neither",
+    "probability": 0.9009833335876465,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "you",
+        "weight": -0.003899976910132606
+      },
+      {
+        "word": "now",
+        "weight": 0.0029919541342614377
+      },
+      {
+        "word": "warned",
+        "weight": 0.002977068246242096
+      },
+      {
+        "word": "noticed",
+        "weight": 0.0026638710194309546
+      },
+      {
+        "word": "to",
+        "weight": 0.002255156841421709
+      },
+      {
+        "word": "Popovi\u0107",
+        "weight": 0.0020201127217698493
+      },
+      {
+        "word": "content",
+        "weight": 0.0016895898528000181
+      },
+      {
+        "word": "s",
+        "weight": -0.0015996599884652426
+      },
+      {
+        "word": "t",
+        "weight": -0.0011247183556399609
+      },
+      {
+        "word": "been",
+        "weight": -0.0006948682979833339
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "Sr\u0111a",
+        "weight": -0.019521738402545452
+      },
+      {
+        "word": "content",
+        "weight": 0.012701641768217087
+      },
+      {
+        "word": "of",
+        "weight": 0.009792506694793701
+      },
+      {
+        "word": "from",
+        "weight": 0.006319164298474789
+      },
+      {
+        "word": "noticed",
+        "weight": 0.005688309669494629
+      },
+      {
+        "word": "going",
+        "weight": 0.005582200363278389
+      },
+      {
+        "word": "blocked",
+        "weight": 0.0038586006100688663
+      },
+      {
+        "word": "s",
+        "weight": 0.0038044769316911697
+      },
+      {
+        "word": "continual",
+        "weight": 0.0036927293986082077
+      },
+      {
+        "word": "you",
+        "weight": -0.003482367843389511
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "predicted_class": "neither",
+    "probability": 0.8733177185058594,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "kidding",
+        "weight": -0.019931333896395217
+      },
+      {
+        "word": "Are",
+        "weight": 0.011400567231670272
+      },
+      {
+        "word": "article",
+        "weight": 0.007399906440694373
+      },
+      {
+        "word": "you",
+        "weight": -0.0071302467099522565
+      },
+      {
+        "word": "crimes",
+        "weight": 0.005542473276280209
+      },
+      {
+        "word": "as",
+        "weight": 0.0050048552250739385
+      },
+      {
+        "word": "being",
+        "weight": -0.004415787476542588
+      },
+      {
+        "word": "it",
+        "weight": 0.0038306454442053974
+      },
+      {
+        "word": "The",
+        "weight": 0.0034506922371942265
+      },
+      {
+        "word": "Give",
+        "weight": 0.002513860074692874
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "deportation",
+        "weight": -0.023566904215840623
+      },
+      {
+        "word": "deportation",
+        "weight": -0.012166070751845837
+      },
+      {
+        "word": "sentence",
+        "weight": 0.007719891573243959
+      },
+      {
+        "word": "article.",
+        "weight": 0.007302599027752876
+      },
+      {
+        "word": "should",
+        "weight": -0.005447611096315086
+      },
+      {
+        "word": "s",
+        "weight": 0.004545353120192885
+      },
+      {
+        "word": "as",
+        "weight": 0.004209987469948828
+      },
+      {
+        "word": "facing",
+        "weight": 0.003848780848784372
+      },
+      {
+        "word": "its",
+        "weight": 0.003339543007314205
+      },
+      {
+        "word": "body",
+        "weight": -0.0032484612960033414
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "predicted_class": "neither",
+    "probability": 0.8929950594902039,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "you",
+        "weight": -0.018462875729886682
+      },
+      {
+        "word": "summary",
+        "weight": 0.009454229401029154
+      },
+      {
+        "word": "recently",
+        "weight": 0.009454178449963447
+      },
+      {
+        "word": "Thank",
+        "weight": 0.009448570376188101
+      },
+      {
+        "word": "edit",
+        "weight": 0.007084747406126401
+      },
+      {
+        "word": "Wikipedia",
+        "weight": -0.006977366313348377
+      },
+      {
+        "word": "that",
+        "weight": -0.0068909302838523695
+      },
+      {
+        "word": "which",
+        "weight": 0.006126935290074506
+      },
+      {
+        "word": "feel",
+        "weight": 0.005926092000910149
+      },
+      {
+        "word": "please",
+        "weight": 0.004394292616556216
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "Crocodile",
+        "weight": 0.007462530396878719
+      },
+      {
+        "word": "intention,",
+        "weight": 0.006705361728866895
+      },
+      {
+        "word": "Hunter.",
+        "weight": -0.0062737008556723595
+      },
+      {
+        "word": "but",
+        "weight": 0.0043782684952020645
+      },
+      {
+        "word": "to",
+        "weight": 0.003539823926985264
+      },
+      {
+        "word": "valid",
+        "weight": -0.0034652147442102432
+      },
+      {
+        "word": "or",
+        "weight": 0.0034070506691932676
+      },
+      {
+        "word": "a",
+        "weight": 0.0030617471784353256
+      },
+      {
+        "word": "should",
+        "weight": -0.002687211363361432
+      },
+      {
+        "word": "The",
+        "weight": 0.0025986386463046074
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "predicted_class": "neither",
+    "probability": 0.8788807988166809,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "What",
+        "weight": -0.0076925580794597525
+      },
+      {
+        "word": "Apple",
+        "weight": -0.006465359085789978
+      },
+      {
+        "word": "to",
+        "weight": 0.004253108699233459
+      },
+      {
+        "word": "bias",
+        "weight": -0.004191333525045781
+      },
+      {
+        "word": "products",
+        "weight": -0.0031168616033017465
+      },
+      {
+        "word": "sections",
+        "weight": 0.0025706203174185463
+      },
+      {
+        "word": "Criticism",
+        "weight": -0.002523491394806198
+      },
+      {
+        "word": "ever",
+        "weight": -0.002102636343590028
+      },
+      {
+        "word": "happened",
+        "weight": -0.0010066674249979907
+      },
+      {
+        "word": "Is",
+        "weight": 0.000585743429768765
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "to",
+        "weight": 0.011263586580753326
+      },
+      {
+        "word": "to",
+        "weight": 0.009741190820932388
+      },
+      {
+        "word": "Wikipedia",
+        "weight": 0.009244181215763092
+      },
+      {
+        "word": "happened",
+        "weight": -0.007662661373615265
+      },
+      {
+        "word": "Apple",
+        "weight": -0.006188791245222092
+      },
+      {
+        "word": "Is",
+        "weight": 0.004886984825134277
+      },
+      {
+        "word": "it?",
+        "weight": 0.004700809717178345
+      },
+      {
+        "word": "Criticism",
+        "weight": 0.0026347078382968903
+      },
+      {
+        "word": "products",
+        "weight": 0.0020811334252357483
+      },
+      {
+        "word": "What",
+        "weight": -0.001409880816936493
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "predicted_class": "neither",
+    "probability": 0.8792272806167603,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "you",
+        "weight": -0.025300023723557778
+      },
+      {
+        "word": "thought",
+        "weight": 0.01643228733119232
+      },
+      {
+        "word": "Dianaa",
+        "weight": 0.012219362728982932
+      },
+      {
+        "word": "were",
+        "weight": 0.011602526702548747
+      },
+      {
+        "word": "as",
+        "weight": 0.011458334511833172
+      },
+      {
+        "word": "request",
+        "weight": 0.01127742315198705
+      },
+      {
+        "word": "a",
+        "weight": -0.008635476299163176
+      },
+      {
+        "word": "cancer",
+        "weight": -0.005375596569362576
+      },
+      {
+        "word": "to",
+        "weight": -0.002731470789424487
+      },
+      {
+        "word": "was",
+        "weight": -0.0007863755074078019
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "cancer'",
+        "weight": -0.01897650770843029
+      },
+      {
+        "word": "has '",
+        "weight": -0.010446542408317327
+      },
+      {
+        "word": "board)",
+        "weight": 0.008481215685606003
+      },
+      {
+        "word": "terminal",
+        "weight": -0.006151590030640364
+      },
+      {
+        "word": "widely-",
+        "weight": 0.005879442906007171
+      },
+      {
+        "word": "no",
+        "weight": 0.004289485048502684
+      },
+      {
+        "word": "has",
+        "weight": 0.004137810319662094
+      },
+      {
+        "word": "individual",
+        "weight": 0.0035244927275925875
+      },
+      {
+        "word": "I",
+        "weight": 0.0029803942888975143
+      },
+      {
+        "word": "you",
+        "weight": -0.0026829997077584267
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "predicted_class": "neither",
+    "probability": 0.4974980354309082,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "Xenophobic",
+        "weight": -0.3025932023778598
+      },
+      {
+        "word": "Oh",
+        "weight": -0.12145831351725604
+      },
+      {
+        "word": "on",
+        "weight": 0.08112959824343768
+      },
+      {
+        "word": "attack",
+        "weight": -0.06779520646654684
+      },
+      {
+        "word": "content",
+        "weight": 0.035930257712596746
+      },
+      {
+        "word": "an",
+        "weight": 0.03403109190677574
+      },
+      {
+        "word": "and",
+        "weight": 0.026526089523134105
+      },
+      {
+        "word": "the",
+        "weight": 0.02628951834348317
+      },
+      {
+        "word": "SITE",
+        "weight": -0.012996501582792244
+      },
+      {
+        "word": "calling",
+        "weight": 0.011422319463621136
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "Xenophobic",
+        "weight": -0.37635880801826715
+      },
+      {
+        "word": "Oh,",
+        "weight": -0.06503185629844666
+      },
+      {
+        "word": "on",
+        "weight": 0.04878590628504753
+      },
+      {
+        "word": "content",
+        "weight": 0.03877272084355354
+      },
+      {
+        "word": "attack",
+        "weight": -0.032824933528900146
+      },
+      {
+        "word": "the",
+        "weight": -0.03152228519320488
+      },
+      {
+        "word": "the",
+        "weight": 0.019519556313753128
+      },
+      {
+        "word": "calling",
+        "weight": 0.019159160554409027
+      },
+      {
+        "word": "SITE",
+        "weight": -0.01871148031204939
+      },
+      {
+        "word": "and",
+        "weight": -0.018134422600269318
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "predicted_class": "offensive",
+    "probability": 0.49136194586753845,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "you",
+        "weight": 0.1666075771186519
+      },
+      {
+        "word": "albanian",
+        "weight": 0.15259540896965842
+      },
+      {
+        "word": "your",
+        "weight": 0.14498530031434675
+      },
+      {
+        "word": "make",
+        "weight": -0.12729919587617972
+      },
+      {
+        "word": "me",
+        "weight": -0.093664124482478
+      },
+      {
+        "word": "wannabe",
+        "weight": 0.06222197249785021
+      },
+      {
+        "word": "laugh",
+        "weight": 0.05058114617288329
+      },
+      {
+        "word": "Greek",
+        "weight": 0.042068798624725345
+      },
+      {
+        "word": "the",
+        "weight": 0.0418231096586116
+      },
+      {
+        "word": "If",
+        "weight": -0.02707828519781241
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "your",
+        "weight": 0.0668269725429127
+      },
+      {
+        "word": "wannabe",
+        "weight": 0.06508201149699744
+      },
+      {
+        "word": "laugh,",
+        "weight": 0.05759644547236219
+      },
+      {
+        "word": "albanian.",
+        "weight": 0.05759644547236219
+      },
+      {
+        "word": "you",
+        "weight": 0.027349861382390372
+      },
+      {
+        "word": "with",
+        "weight": 0.025707276650272042
+      },
+      {
+        "word": "your",
+        "weight": 0.025707276650272042
+      },
+      {
+        "word": "\"",
+        "weight": 0.024930903615313582
+      },
+      {
+        "word": "primarily",
+        "weight": 0.01650164478633087
+      },
+      {
+        "word": "for",
+        "weight": 0.01650164478633087
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "predicted_class": "neither",
+    "probability": 0.5828598141670227,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "normal",
+        "weight": -0.10464471712272962
+      },
+      {
+        "word": "URL",
+        "weight": -0.09665915551885806
+      },
+      {
+        "word": "never",
+        "weight": -0.07996004424025244
+      },
+      {
+        "word": "straight",
+        "weight": -0.07458442687876278
+      },
+      {
+        "word": "know",
+        "weight": 0.06835931418859939
+      },
+      {
+        "word": "you",
+        "weight": -0.0652457221287475
+      },
+      {
+        "word": "Harry",
+        "weight": -0.05569003919345449
+      },
+      {
+        "word": "said",
+        "weight": -0.05280550799843371
+      },
+      {
+        "word": "Ok",
+        "weight": 0.05143463254596381
+      },
+      {
+        "word": "s",
+        "weight": -0.031074080618209078
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "Harry",
+        "weight": -0.13161641359329224
+      },
+      {
+        "word": "normal\"",
+        "weight": -0.08037637080997229
+      },
+      {
+        "word": "never",
+        "weight": -0.07313413918018341
+      },
+      {
+        "word": "know...",
+        "weight": 0.07076866086572409
+      },
+      {
+        "word": "Ok",
+        "weight": 0.06471050623804331
+      },
+      {
+        "word": "you",
+        "weight": -0.06449324730783701
+      },
+      {
+        "word": "s",
+        "weight": -0.046916231513023376
+      },
+      {
+        "word": "straight",
+        "weight": -0.04622585326433182
+      },
+      {
+        "word": "it'",
+        "weight": 0.04615760035812855
+      },
+      {
+        "word": "it'",
+        "weight": 0.04293014481663704
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "predicted_class": "neither",
+    "probability": 0.8844282031059265,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "stuck",
+        "weight": -0.0485779903644693
+      },
+      {
+        "word": "discussion",
+        "weight": 0.027560632246446306
+      },
+      {
+        "word": "statements",
+        "weight": 0.020925213826674054
+      },
+      {
+        "word": "unstuck",
+        "weight": 0.02045388886307653
+      },
+      {
+        "word": "on",
+        "weight": 0.01546780231870256
+      },
+      {
+        "word": "recall",
+        "weight": 0.0149409205106895
+      },
+      {
+        "word": "with",
+        "weight": 0.012594961197787214
+      },
+      {
+        "word": "you",
+        "weight": -0.010786784844909473
+      },
+      {
+        "word": "You",
+        "weight": -0.006628027139634207
+      },
+      {
+        "word": "Rothbard",
+        "weight": -0.005302991533473444
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "stuck\"\"",
+        "weight": -0.16846883529797196
+      },
+      {
+        "word": "unstuck",
+        "weight": -0.0676778422202915
+      },
+      {
+        "word": "discussion \"\"",
+        "weight": 0.05726804584264755
+      },
+      {
+        "word": "that",
+        "weight": 0.04541086684912443
+      },
+      {
+        "word": "it",
+        "weight": 0.038900523679330945
+      },
+      {
+        "word": "perhaps",
+        "weight": 0.019594276323914528
+      },
+      {
+        "word": "will",
+        "weight": 0.01883499720133841
+      },
+      {
+        "word": "get",
+        "weight": -0.014605888864025474
+      },
+      {
+        "word": "article,",
+        "weight": 0.014209801331162453
+      },
+      {
+        "word": "you",
+        "weight": -0.013758299872279167
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "predicted_class": "neither",
+    "probability": 0.8914913535118103,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "for",
+        "weight": -0.0038290269068177053
+      },
+      {
+        "word": "contribute",
+        "weight": -0.0032117183911213316
+      },
+      {
+        "word": "new",
+        "weight": -0.002455110676897978
+      },
+      {
+        "word": "Ohnoitsjamie",
+        "weight": 0.0022106534372653623
+      },
+      {
+        "word": "SPA",
+        "weight": 0.0021594364800033763
+      },
+      {
+        "word": "too",
+        "weight": -0.001442052884469726
+      },
+      {
+        "word": "the",
+        "weight": 0.001416073954080931
+      },
+      {
+        "word": "so",
+        "weight": 0.0012951360909365002
+      },
+      {
+        "word": "WP",
+        "weight": -0.0012698409587889536
+      },
+      {
+        "word": "direction",
+        "weight": 0.0006794972407007157
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "I",
+        "weight": 0.01200246624648571
+      },
+      {
+        "word": "Ohnoitsjamie,",
+        "weight": 0.010997332632541656
+      },
+      {
+        "word": "SPA",
+        "weight": 0.009272612631320953
+      },
+      {
+        "word": "should",
+        "weight": -0.006598697975277901
+      },
+      {
+        "word": "not",
+        "weight": 0.0052207112312316895
+      },
+      {
+        "word": "helps.",
+        "weight": 0.004902280867099762
+      },
+      {
+        "word": "too",
+        "weight": -0.004807319492101669
+      },
+      {
+        "word": "to",
+        "weight": 0.003341248258948326
+      },
+      {
+        "word": "sure",
+        "weight": 0.003243250772356987
+      },
+      {
+        "word": "direction",
+        "weight": 0.0030117109417915344
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "predicted_class": "neither",
+    "probability": 0.6831991076469421,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "piss",
+        "weight": -0.25420622731601955
+      },
+      {
+        "word": "Mbz",
+        "weight": -0.04829923445947178
+      },
+      {
+        "word": "to",
+        "weight": 0.04742734207200284
+      },
+      {
+        "word": "Though",
+        "weight": 0.02866363418071949
+      },
+      {
+        "word": "You",
+        "weight": 0.02532859882987499
+      },
+      {
+        "word": "Wikipedia",
+        "weight": -0.021658766287677437
+      },
+      {
+        "word": "genuine",
+        "weight": 0.02097415255759417
+      },
+      {
+        "word": "benefit",
+        "weight": 0.02039416506603118
+      },
+      {
+        "word": "can",
+        "weight": 0.01901212153776683
+      },
+      {
+        "word": "or",
+        "weight": 0.015417707871652113
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "piss",
+        "weight": -0.3139758234610781
+      },
+      {
+        "word": "to",
+        "weight": -0.09753902058582753
+      },
+      {
+        "word": "Mbz",
+        "weight": -0.03968607715796679
+      },
+      {
+        "word": "improve",
+        "weight": 0.023944797421184678
+      },
+      {
+        "word": "question\u2014",
+        "weight": 0.021359188559775553
+      },
+      {
+        "word": "\" :::",
+        "weight": 0.01707045842582981
+      },
+      {
+        "word": "ahead",
+        "weight": -0.016738979802245185
+      },
+      {
+        "word": "go",
+        "weight": 0.016269558384304956
+      },
+      {
+        "word": "but",
+        "weight": 0.015623169640700022
+      },
+      {
+        "word": "yourself",
+        "weight": -0.013513845857232809
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "predicted_class": "threat",
+    "probability": 0.49464094638824463,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "her",
+        "weight": 0.18663317925574469
+      },
+      {
+        "word": "Fuck",
+        "weight": 0.149650479487812
+      },
+      {
+        "word": "in",
+        "weight": 0.08857519257494662
+      },
+      {
+        "word": "the",
+        "weight": 0.07247361944511078
+      },
+      {
+        "word": "URL",
+        "weight": 0.029108656402668666
+      },
+      {
+        "word": "user",
+        "weight": -0.013075843363532659
+      },
+      {
+        "word": "pussy",
+        "weight": -0.013064598847697641
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "Fuck",
+        "weight": 0.1571163882035762
+      },
+      {
+        "word": "her",
+        "weight": 0.1444303726311773
+      },
+      {
+        "word": "in",
+        "weight": 0.08433286007493734
+      },
+      {
+        "word": "@",
+        "weight": 0.07229462871327996
+      },
+      {
+        "word": "user",
+        "weight": -0.047566921915858984
+      },
+      {
+        "word": "URL",
+        "weight": 0.020887197577394545
+      },
+      {
+        "word": "pussy",
+        "weight": -0.007491948665119708
+      },
+      {
+        "word": "the",
+        "weight": 0.005009736865758896
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "predicted_class": "neither",
+    "probability": 0.8969840407371521,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "Please",
+        "weight": 0.007566763452547727
+      },
+      {
+        "word": "world",
+        "weight": -0.007420185004549163
+      },
+      {
+        "word": "leaders",
+        "weight": -0.00489844647124991
+      },
+      {
+        "word": "thanks",
+        "weight": 0.004666719818104038
+      },
+      {
+        "word": "of",
+        "weight": 0.004060963453374072
+      },
+      {
+        "word": "restore",
+        "weight": 0.003209855763031686
+      },
+      {
+        "word": "In",
+        "weight": 0.002862793569130867
+      },
+      {
+        "word": "created",
+        "weight": 0.0028585688250979805
+      },
+      {
+        "word": "I",
+        "weight": 0.00231258523791209
+      },
+      {
+        "word": "course",
+        "weight": 0.0021365802891915478
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "restore,",
+        "weight": 0.010563690215349197
+      },
+      {
+        "word": "I",
+        "weight": 0.010278984904289246
+      },
+      {
+        "word": "of",
+        "weight": 0.010275144129991531
+      },
+      {
+        "word": "thanks.",
+        "weight": 0.007700640708208084
+      },
+      {
+        "word": "leaders.",
+        "weight": -0.007473204284906387
+      },
+      {
+        "word": "In",
+        "weight": 0.004425961524248123
+      },
+      {
+        "word": "world",
+        "weight": 0.0031509362161159515
+      },
+      {
+        "word": "the",
+        "weight": 0.0030823014676570892
+      },
+      {
+        "word": "1929",
+        "weight": 0.002736411988735199
+      },
+      {
+        "word": "cleaning",
+        "weight": -0.0024078674614429474
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "predicted_class": "neither",
+    "probability": 0.8852208852767944,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "advised",
+        "weight": 0.047184890508924986
+      },
+      {
+        "word": "should",
+        "weight": 0.024974630687178503
+      },
+      {
+        "word": "bad",
+        "weight": -0.0213440200678613
+      },
+      {
+        "word": "pushing",
+        "weight": 0.020545973713909003
+      },
+      {
+        "word": "You",
+        "weight": -0.01879566202254082
+      },
+      {
+        "word": "have",
+        "weight": 0.01680601418316029
+      },
+      {
+        "word": "sockpuppets",
+        "weight": -0.013707068483403823
+      },
+      {
+        "word": "you",
+        "weight": -0.012262306184907455
+      },
+      {
+        "word": "form",
+        "weight": 0.008850178538498359
+      },
+      {
+        "word": "has",
+        "weight": -0.006033869734261997
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "You",
+        "weight": -0.05735167022794485
+      },
+      {
+        "word": "advised",
+        "weight": 0.013706801924854517
+      },
+      {
+        "word": "RFAr.",
+        "weight": -0.012165449559688568
+      },
+      {
+        "word": "left",
+        "weight": -0.01182195683941245
+      },
+      {
+        "word": "sockpuppets.",
+        "weight": -0.009522974956780672
+      },
+      {
+        "word": "be",
+        "weight": 0.009250590112060308
+      },
+      {
+        "word": "convinced",
+        "weight": 0.008297190070152283
+      },
+      {
+        "word": "also",
+        "weight": 0.007763352245092392
+      },
+      {
+        "word": "should",
+        "weight": 0.007052724249660969
+      },
+      {
+        "word": "KaintheScion/",
+        "weight": 0.006687152199447155
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "predicted_class": "neither",
+    "probability": 0.8900448083877563,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "U",
+        "weight": 0.003607200029007784
+      },
+      {
+        "word": "feedback",
+        "weight": -0.0033515870105309885
+      },
+      {
+        "word": "second",
+        "weight": -0.0031313225640015674
+      },
+      {
+        "word": "Jones",
+        "weight": -0.0026040273199743028
+      },
+      {
+        "word": "agree",
+        "weight": -0.002585823450942109
+      },
+      {
+        "word": "examples",
+        "weight": -0.002371517308178688
+      },
+      {
+        "word": "disagree",
+        "weight": -0.0023162642975673975
+      },
+      {
+        "word": "this",
+        "weight": 0.0020339485376540444
+      },
+      {
+        "word": "more",
+        "weight": -0.001293027485577919
+      },
+      {
+        "word": "paragraph",
+        "weight": 0.0010395001647353944
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "and",
+        "weight": 0.006052680313587189
+      },
+      {
+        "word": "or",
+        "weight": 0.005316372339924176
+      },
+      {
+        "word": "added",
+        "weight": 0.005154639482498169
+      },
+      {
+        "word": "U.",
+        "weight": 0.004932736977934837
+      },
+      {
+        "word": "and",
+        "weight": 0.004679774244626363
+      },
+      {
+        "word": "more",
+        "weight": 0.0046166833490133286
+      },
+      {
+        "word": "to",
+        "weight": 0.004266927018761635
+      },
+      {
+        "word": "examples.",
+        "weight": 0.0037904400378465652
+      },
+      {
+        "word": "Jones",
+        "weight": -0.0035910438746213913
+      },
+      {
+        "word": "if",
+        "weight": 0.003486054018139839
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "predicted_class": "neither",
+    "probability": 0.8822318315505981,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "at",
+        "weight": 0.018942373212167383
+      },
+      {
+        "word": "article",
+        "weight": 0.017457818846532785
+      },
+      {
+        "word": "Paley",
+        "weight": 0.01656886477329594
+      },
+      {
+        "word": "GAN",
+        "weight": -0.01364243698790035
+      },
+      {
+        "word": "I",
+        "weight": 0.009664054062687706
+      },
+      {
+        "word": "nominated",
+        "weight": 0.0060753714147569636
+      },
+      {
+        "word": "this",
+        "weight": -0.005410249599241455
+      },
+      {
+        "word": "Graham",
+        "weight": 0.005224273357897525
+      },
+      {
+        "word": "FYI",
+        "weight": -0.00406363864578977
+      },
+      {
+        "word": "have",
+        "weight": -0.0012297291006811266
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "GAN",
+        "weight": -0.10707864724099636
+      },
+      {
+        "word": "at",
+        "weight": 0.06377446185797453
+      },
+      {
+        "word": "article",
+        "weight": 0.039305741898715496
+      },
+      {
+        "word": "Graham",
+        "weight": 0.013643190264701843
+      },
+      {
+        "word": "Paley",
+        "weight": 0.011690698564052582
+      },
+      {
+        "word": "this",
+        "weight": 0.008819468319416046
+      },
+      {
+        "word": "I",
+        "weight": 0.008222982287406921
+      },
+      {
+        "word": "Edward",
+        "weight": 0.006241276860237122
+      },
+      {
+        "word": "nominated",
+        "weight": -0.004983961582183838
+      },
+      {
+        "word": "FYI",
+        "weight": -0.0015130862593650818
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "predicted_class": "threat",
+    "probability": 0.4139639735221863,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "commit",
+        "weight": 0.15182934954955266
+      },
+      {
+        "word": "sucide",
+        "weight": 0.1189429598414574
+      },
+      {
+        "word": "should",
+        "weight": 0.10652825962081618
+      },
+      {
+        "word": "IF",
+        "weight": 0.10259999189698542
+      },
+      {
+        "word": "ever",
+        "weight": 0.06266441789942813
+      },
+      {
+        "word": "floyd",
+        "weight": 0.04336305340834639
+      },
+      {
+        "word": "kid",
+        "weight": -0.039919801409553
+      },
+      {
+        "word": "you",
+        "weight": 0.022115091561315026
+      },
+      {
+        "word": "a",
+        "weight": -0.007824551353750167
+      },
+      {
+        "word": "meet",
+        "weight": -0.004612680431728655
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "sucide",
+        "weight": 0.4327734690159559
+      },
+      {
+        "word": "commit",
+        "weight": -0.2734537236392498
+      },
+      {
+        "word": "should",
+        "weight": 0.11963737430050969
+      },
+      {
+        "word": "IF",
+        "weight": 0.06048980145715177
+      },
+      {
+        "word": "you",
+        "weight": -0.05864060274325311
+      },
+      {
+        "word": "meet",
+        "weight": -0.048555717803537846
+      },
+      {
+        "word": "ever",
+        "weight": 0.04230355843901634
+      },
+      {
+        "word": "name",
+        "weight": 0.032888981280848384
+      },
+      {
+        "word": "you",
+        "weight": 0.0284552457742393
+      },
+      {
+        "word": "floyd",
+        "weight": 0.02386680501513183
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "predicted_class": "offensive",
+    "probability": 0.4381917417049408,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "Sex",
+        "weight": 0.05909382913507974
+      },
+      {
+        "word": "girls",
+        "weight": 0.05763115208992474
+      },
+      {
+        "word": "promiscuous",
+        "weight": 0.052063371807224874
+      },
+      {
+        "word": "Those",
+        "weight": 0.050291277953167283
+      },
+      {
+        "word": "of",
+        "weight": -0.046991159526403814
+      },
+      {
+        "word": "tax",
+        "weight": -0.04338965322519663
+      },
+      {
+        "word": "baby",
+        "weight": 0.04129002134914404
+      },
+      {
+        "word": "can",
+        "weight": -0.0332431620917234
+      },
+      {
+        "word": "means",
+        "weight": -0.03037321952790837
+      },
+      {
+        "word": "has",
+        "weight": -0.025725254399710264
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "Sex",
+        "weight": 0.059815782122313976
+      },
+      {
+        "word": "sexually",
+        "weight": 0.05552860623194227
+      },
+      {
+        "word": "sex,",
+        "weight": 0.04686313125518306
+      },
+      {
+        "word": "Those",
+        "weight": 0.042360876803286374
+      },
+      {
+        "word": "promiscuous",
+        "weight": 0.041976747061394586
+      },
+      {
+        "word": "pregnant",
+        "weight": 0.032434542561532
+      },
+      {
+        "word": "little",
+        "weight": 0.030454547959379852
+      },
+      {
+        "word": "AIDS",
+        "weight": -0.027686496905516833
+      },
+      {
+        "word": "girls",
+        "weight": 0.023925874731503427
+      },
+      {
+        "word": "need",
+        "weight": 0.02299756684806198
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "predicted_class": "offensive",
+    "probability": 0.8694428205490112,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "penis",
+        "weight": 0.3937990795113856
+      },
+      {
+        "word": "Penis",
+        "weight": 0.22932686065447996
+      },
+      {
+        "word": "360",
+        "weight": -0.03607903722183907
+      },
+      {
+        "word": "A05",
+        "weight": 0.02869205014557126
+      },
+      {
+        "word": "the",
+        "weight": -0.028373171730677996
+      },
+      {
+        "word": "492",
+        "weight": 0.02360360546792342
+      },
+      {
+        "word": "Dorsal",
+        "weight": -0.022622625541554673
+      },
+      {
+        "word": "inguinal",
+        "weight": 0.022613868037397494
+      },
+      {
+        "word": "artery",
+        "weight": -0.021648046297215097
+      },
+      {
+        "word": "deep",
+        "weight": 0.015401322745586192
+      }
+    ],
+    "top_word_supports": true,
+    "shap_top_words": [
+      {
+        "word": "penis]],",
+        "weight": 0.15584957296960056
+      },
+      {
+        "word": "the",
+        "weight": 0.11943575972691178
+      },
+      {
+        "word": "penis,",
+        "weight": 0.11747519444907084
+      },
+      {
+        "word": "MeshName =",
+        "weight": 0.10453876774408855
+      },
+      {
+        "word": "the",
+        "weight": 0.09944104676833376
+      },
+      {
+        "word": "Penis |",
+        "weight": 0.09939775758539326
+      },
+      {
+        "word": "the",
+        "weight": 0.07327924203127623
+      },
+      {
+        "word": "penis |",
+        "weight": 0.06593701522797346
+      },
+      {
+        "word": "penis |",
+        "weight": 0.05847137758973986
+      },
+      {
+        "word": "the",
+        "weight": 0.04828811949118972
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "predicted_class": "neither",
+    "probability": 0.8835462331771851,
+    "method": "lime+shap",
+    "top_words": [
+      {
+        "word": "Winnington",
+        "weight": -0.006052609058146291
+      },
+      {
+        "word": "reliable",
+        "weight": -0.0027942519025690757
+      },
+      {
+        "word": "pronoun",
+        "weight": -0.0027863411730984933
+      },
+      {
+        "word": "misleading",
+        "weight": -0.002634370243268825
+      },
+      {
+        "word": "s",
+        "weight": -0.0024403298532948195
+      },
+      {
+        "word": "found",
+        "weight": -0.0022689214854325307
+      },
+      {
+        "word": "out",
+        "weight": -0.002010614635936493
+      },
+      {
+        "word": "it",
+        "weight": -0.00196335513126808
+      },
+      {
+        "word": "Broadway",
+        "weight": -0.001867402364232148
+      },
+      {
+        "word": "The",
+        "weight": 0.0015214238035566078
+      }
+    ],
+    "top_word_supports": false,
+    "shap_top_words": [
+      {
+        "word": "misleading",
+        "weight": 0.013464439660310745
+      },
+      {
+        "word": "pronoun?",
+        "weight": -0.006483486853539944
+      },
+      {
+        "word": "bit",
+        "weight": 0.005527333356440067
+      },
+      {
+        "word": "a",
+        "weight": -0.00369249377399683
+      },
+      {
+        "word": "Francis",
+        "weight": 0.003546963445842266
+      },
+      {
+        "word": "s",
+        "weight": 0.0028160344809293747
+      },
+      {
+        "word": "be",
+        "weight": -0.002772320993244648
+      },
+      {
+        "word": "Jeffreys",
+        "weight": 0.0023734100783864656
+      },
+      {
+        "word": "Yours",
+        "weight": 0.002138910504678885
+      },
+      {
+        "word": "3",
+        "weight": 0.0019608670845627785
+      }
+    ]
+  }
+]

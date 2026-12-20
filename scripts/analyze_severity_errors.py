@@ -78,7 +78,10 @@ def main() -> None:
     val_loader = build_eval_loader(val_dataset, tokenizer, args.batch_size, args.num_workers)
 
     logger.info(f"running inference on up to {args.max_eval_rows} validation rows")
-    predictions, labels = collect_severity_predictions(model, val_loader, device, args.max_eval_rows)
+    predictions, labels = collect_severity_predictions(model,
+                                                        val_loader, 
+                                                        device, 
+                                                        args.max_eval_rows)
     logger.info(f"scored {len(labels)} rows with valid severity")
 
     print("\nPer-class report:")
@@ -96,7 +99,7 @@ def main() -> None:
 
     adjacent_errors = 0
     distant_errors = 0
-    for true_index, predicted_index in zip(labels, predictions):
+    for true_index, predicted_index in zip(labels, predictions, strict=True):
         if true_index == predicted_index:
             continue
         if abs(int(true_index) - int(predicted_index)) == 1:
