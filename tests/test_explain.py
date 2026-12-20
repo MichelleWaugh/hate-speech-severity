@@ -82,3 +82,20 @@ def test_summary_records_supporting_top_word(tmp_path, use_shap):
     assert (tmp_path / "sample_00.html").exists()
     if use_shap:
         assert record["shap_top_words"][0]["word"] == "kill"
+
+def test_stratified_samples_cover_every_class(tmp_path):
+    labels = [0, 1, 2, 3] * 30
+    frame = pd.DataFrame(
+        {
+            "uid": [f"{index:03d}" for index in range(120)],
+            "text": [f"class{label} comment {index}" for index, label in enumerate(labels)],
+            "split": ["val"] * 120,
+            "label": labels,
+        }
+    )
+    frame.to_parquet(tmp_path / "dataset.parquet")
+    create_samples(tmp_path / "dataset.parquet", tmp_path / "balanced.txt", 42, stratified=True)
+    samples = read_samples(tmp_path / "balanced.txt")
+    assert len(samples) == 20
+    for label in range(4):
+        assert sum(sample.startswith(f"class{label}") for sample in samples) == 5
