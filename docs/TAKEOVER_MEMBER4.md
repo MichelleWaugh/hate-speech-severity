@@ -47,7 +47,8 @@ Expected: torch.Size([1, 4]) torch.Size([1, 4]) torch.Size([1, 8])
 reports/eval has no per-comment validation labels, so compare with reports/explain/summary.json.
 
     python -m hsd.explain.explain --output-dir artifacts/consistency --num-samples 100
-    python -c "import json; a=json.load(open('reports/explain/summary.json')); b=json.load(open('artifacts/consistency/summary.json')); print(sum(x['predicted_class']==y['predicted_class'] for x,y in zip(a,b)), 'of', len(a))"
+        
+        python -c "import json; a=json.load(open('reports/explain/summary.json', encoding='utf-8')); b=json.load(open('artifacts/consistency/summary.json', encoding='utf-8')); print(sum(x['predicted_class']==y['predicted_class'] for x,y in zip(a,b)), 'of', len(a))"
 
 Expected: 20 of 20
 
@@ -73,13 +74,16 @@ Read docs/STAGE5_HANDOFF.md, src/hsd/models/multitask.py, src/hsd/data/text.py a
 | No module named hsd | Activate .venv and run pip install -e . |
 | OSError for xlm-roberta-base | The first load needs internet |
 | No space left on device | Free several GB of disk space |
+| OSError: No such file or directory with a very long torch path | Windows path length limit | Create the venv with a short path, for example py -3.12 -m venv C:\hsdenv |
 
 ## Test record
 
+Tested by Member 3 on Windows with PowerShell 5.1, Python 3.12.x, in a fresh clone with a new virtual environment (created at C:\hsdclean).
+
 | Step | Run by | Date | Python | Result |
 | --- | --- | --- | --- | --- |
-| 2 Clone | | | | |
-| 3 Install and tests | | | | |
-| 4 Model pull | | | | |
-| 5 Smoke test | | | | |
-| 6 Consistency | | | | |
+| 2 Clone and tags | Member 3 | 2026-12-20 | 3.12.x | v0.3-model and v0.4-eval present |
+| 3 Install, pytest, ruff | Member 3 | 2026-12-20 | 3.12.x | 115 passed, all checks passed |
+| 4 Model pull | Member 3 | 2026-12-20 | 3.12.x | multitask.pt and config files downloaded |
+| 5 Smoke test | Member 3 | 2026-12-20 | 3.12.x | torch.Size([1, 4]) torch.Size([1, 4]) torch.Size([1, 8]) |
+| 6 Consistency | Member 3 | 2026-12-20 | 3.12.x | 20 of 20 |
